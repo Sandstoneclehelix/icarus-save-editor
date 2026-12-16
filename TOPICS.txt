@@ -1,0 +1,17 @@
+icarus
+icarus-windows
+icarus-offline
+icarus-tool
+icarus-save-windows
+icarus-save-offline
+icarus-save-tool
+icarus-save-editor
+icarus-config-editor
+icarus-profile-manager
+icarus-save-editor-windows
+icarus-resource-editor
+icarus-talent-editor
+icarus-mission-progress
+icarus-backups
+icarus-saved-profiles
+icarus-quick-restore
